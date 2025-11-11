@@ -1,0 +1,69 @@
+@font-face { font-family: 'font1'; src: url('https://hohah-ak99.github.io/temaku/wp-content/plugins/font-preview-custom/fonts/font1.ttf') format('truetype'); }
+@font-face { font-family: 'font2'; src: url('https://hohah-ak99.github.io/temaku/wp-content/plugins/font-preview-custom/fonts/font2.ttf') format('truetype'); }
+@font-face { font-family: 'font3'; src: url('https://hohah-ak99.github.io/temaku/wp-content/plugins/font-preview-custom/fonts/font3.ttf') format('truetype'); }
+@font-face { font-family: 'font4'; src: url('https://hohah-ak99.github.io/temaku/wp-content/plugins/font-preview-custom/fonts/font4.ttf') format('truetype'); }
+
+.font-preview-container {
+  text-align: center;  
+  width: 100%;
+  margin-bottom: 25px;
+  box-sizing: border-box;
+}
+
+.font-preview-title {
+  font-weight: 700;
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.font-preview-subtext {
+  font-size: 13px;
+  color: #777;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.color-picker {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.font-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.font-box {
+  padding: 10px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.font-box:hover {
+  border-color: #999;
+}
+
+.font-box.selected {
+  border-color: #ffb6c1;
+  background: #fff7fa;
+}
+
+.font-box[data-font="font1"] { font-family: 'font1'; font-size: 40px; }
+.font-box[data-font="font2"] { font-family: 'font2'; font-size: 40px; }
+.font-box[data-font="font3"] { font-family: 'font3'; font-size: 40px; }
+.font-box[data-font="font4"] { font-family: 'font4'; font-size: 40px; }
+
+.single_add_to_cart_button.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#fontInput {
+border: 1px solid #ddd;
+border-radius: 8px;
+}
